@@ -1,69 +1,54 @@
-# Publicaciones para Telegram — `[ElKing Tech] iOS System Sounds` (ES / EN)
+# Telegram Post — ElKing iOSSounds v1.0.0 (Pro Channel Style • ES / EN)
+
+> **Imagen recomendada / Attach Banner:** `assets/preview_iossounds_v100.png`
 
 ---
 
-## Publicación 1 — Descripción + Link al Repo (Adjuntar capturas aquí)
+## Opción 1 — HTML directo para Telegram Bot API (`sendPhoto`, < 1024 caracteres)
 
-```text
-👑 [ElKing Tech] iOS System Sounds v1.0.0 (Temp Root Safe) 👑
-Rey absoluto del sistema de tu equipo.
-🛡️ Nivel de Riesgo / Risk Level: 🟢 Cero Bootloop (100% Systemless • ~550 KB)
+```html
+<blockquote><b>ElKing iOSSounds v1.0.0 — iOS System Sounds (Temp Root)</b></blockquote>
 
-[🇪🇸 ESPAÑOL]
-🔊 ¡Completa el trío iOS en tu Android (Emojis + Fuente SF Pro + Sonidos iOS) sin tocar tu sistema real!
+<blockquote expandable><b>Qué incluye / Features:</b>
+• 37 sonidos OGG limpios estilo iOS: bloqueo, desbloqueo, carga, teclado, cámara y volumen
+• Tonos IOS* listos en Ajustes → Sonido (llamadas, notificaciones y alarmas)
+• Compatible con /product y /system_ext en SAR (XOS, HiOS, One UI, HyperOS, AOSP)
+• 100% systemless en RAM para Temp Root (KernelSU / Next / Magisk / APatch)</blockquote>
 
-🔹 ¿Qué incluye?
-• 37 sonidos iOS en formato OGG: bloqueo, desbloqueo, carga (cable e inalámbrica), teclado, cámara, captura, NFC y batería baja.
-• Nuevos tonos iOS listos en Ajustes → Sonido para llamadas (Reflection, Sashimi), notificaciones y alarmas.
-• Compatible con Tecno (HiOS), Infinix (XOS), Samsung (One UI), HyperOS y AOSP en Android 12–16.
-• Cero bootloop, cero cambios permanentes y cámara 100% intacta.
+<blockquote>Tested on: Android 16 (XOS Temp Root) • Supports Android 12–16</blockquote>
 
-🔗 Repositorio GitHub y código fuente:
-https://github.com/Elkin151123/ElKingTech-iOSSounds-TempRoot
+<blockquote>By: @ElKingTechSolutions</blockquote>
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+<blockquote>👉 <a href="https://github.com/Elkin151123/ElKingTech-iOSSounds-TempRoot/releases/latest">Download ZIP</a>
+👉 <a href="https://github.com/Elkin151123/ElKingTech-iOSSounds-TempRoot">GitHub Repo</a>
+👉 <a href="https://t.me/ElKingTechSolutions">Canal / Channel</a></blockquote>
 
-[🇬🇧 ENGLISH]
-🔊 Complete the iOS trio on Android (Emojis + SF Pro Font + iOS System Sounds) without modifying real system partitions!
+<blockquote>How to use: Flashea el ZIP en KernelSU/Magisk (con 1 metamódulo de montaje activo) y haz Soft Reboot.</blockquote>
 
-🔹 What's included?
-• 37 authentic OGG iOS sounds: lock, unlock, wired/wireless charging, keyboard, camera shutter, screenshot, NFC, and low battery.
-• iOS ringtones (Reflection, Sashimi), notification alerts, and alarms available right inside Sound Settings.
-• Compatible with Tecno (HiOS), Infinix (XOS), Samsung (One UI), HyperOS & AOSP on Android 12–16.
-• Zero bootloop risk, zero permanent edits, stock camera stays untouched.
-
-🔗 GitHub Repository & Source:
-https://github.com/Elkin151123/ElKingTech-iOSSounds-TempRoot
-
-👇 Guía de instalación abajo / Installation guide below 👇
-👨‍💻 By ELKIN — @ElKingTechSolutions
+<blockquote>Note: Cero Bootloop — un reinicio normal sin root temporal restaura tu audio original. 🙏</blockquote>
 ```
 
 ---
 
-## Publicación 2 — Guía de Instalación (ES / EN)
+## Opción 2 — Texto limpio para copiar/pegar manual en Telegram Desktop
+*(Selecciona cada bloque y pulsa `Ctrl+Shift+.` en Telegram Desktop para darle formato Quote)*
 
 ```text
-📘 GUÍA DE INSTALACIÓN / INSTALLATION GUIDE
-👑 [ElKing Tech] iOS System Sounds v1.0.0
+ElKing iOSSounds v1.0.0 — iOS System Sounds (Temp Root)
 
-[🇪🇸 ESPAÑOL]
-1️⃣ Requisito (KernelSU / BakaSU / SukiSU / DirtyFrag):
-   Ten instalado UN solo metamódulo de montaje (Mountify, meta-overlayfs, magic_mount_rs o Hybrid Mount). En Magisk no hace falta.
-2️⃣ Descarga ElKingTech-iOSSounds-TempRoot_v1.0.0.zip (desde este canal o Releases en GitHub).
-3️⃣ Instala desde tu gestor de Root → Módulos → Instalar desde almacenamiento.
-4️⃣ Haz un Soft Reboot (deja desactivado Autorun mientras pruebas).
-5️⃣ Entra a Ajustes → Sonido y vibración para activar sonidos de bloqueo/carga/toque y elegir los nuevos tonos IOS*.
+Qué incluye / Features:
+• 37 sonidos OGG estilo iOS (bloqueo, carga, teclado, cámara, volumen y tonos IOS*)
+• Compatible con particiones /product y /system_ext en Android 12–16
+• 100% systemless para Temp Root (KernelSU, Next, BakaSU, Magisk, APatch)
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Tested on: Android 16 (XOS Temp Root) • Android 12–16
 
-[🇬🇧 ENGLISH]
-1️⃣ Prerequisite (KernelSU / BakaSU / SukiSU / DirtyFrag):
-   Have ONE mounting metamodule installed (Mountify, meta-overlayfs, magic_mount_rs, or Hybrid Mount). Not needed on Magisk.
-2️⃣ Download ElKingTech-iOSSounds-TempRoot_v1.0.0.zip (from this channel or GitHub Releases).
-3️⃣ Flash via Root Manager → Modules → Install from storage.
-4️⃣ Perform a Soft Reboot (keep Autorun off while testing).
-5️⃣ Open Settings → Sound & vibration to enable lock/charging/touch sounds and select the new IOS* ringtones/notifications.
+By: @ElKingTechSolutions
 
-📢 @ElKingTechSolutions — #softreboot #umount
+👉 Download ZIP: https://github.com/Elkin151123/ElKingTech-iOSSounds-TempRoot/releases/latest
+👉 GitHub Repo: https://github.com/Elkin151123/ElKingTech-iOSSounds-TempRoot
+
+How to use: Instala el ZIP desde KernelSU/Magisk y haz Soft Reboot.
+
+Note: Comparte el link oficial del canal en vez de reenviar el archivo directo.
 ```

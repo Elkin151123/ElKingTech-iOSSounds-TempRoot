@@ -15,6 +15,10 @@
   [🇪🇸 Español](#-español) • [🇬🇧 English](#-english)
 </div>
 
+<p align="center">
+  <img src="./assets/preview_iossounds_v100.png" alt="ElKing iOSSounds v1.0.0 Preview" width="100%" />
+</p>
+
 ---
 
 ## 🇪🇸 Español
